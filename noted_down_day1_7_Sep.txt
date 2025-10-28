@@ -1,0 +1,174 @@
+So don't write anything on the paper or notepad during the session, I will share everything with you. 
+
+I will make notes for you for each session.
+
+
+*******************************************************
+
+SDET with AI
+
+Frontend automation(java Selenium)
+API manual testing
+API Automation
+Mobile AUtomation
+Frameworks------------3 FWs Frontend, 1 FW API, 1 Mobile, 1 generic that can handle web,api and mobile
+CI/CD implementation
+Real time project work 
+AI in testing
+
+**************************************************
+
+
+
+JDK installation
+Eclipse setup
+compilation vs interpration
+path variable concept
+
+
+JDK vs JRE vs JVM
+
+
+Java development kit
+Java runtime environment
+Java virtual machine
+
+when we want to write + execute the code then we must have JDK in our system.
+
+
+when we want to only execute the code if we have JRE in our system yes we can. JRE will provide a run time environment.
+
+
+
+JVM(Java virtual machine) that will actually execute the code in the environment provided by JRE
+
+
+
+
+what we need ?
+we need JDK because we want to write + execute the code so we need jDK in our system.
+
+I am sharing the installation steps for windows, for mac/Linux please ping me personally.
+
+
+
+depending upon your system requirement download the jdk exe file.
+
+if your system is 64 bit then download the x64 exe file
+if your system is 32 bit then download the x86 exe file
+
+
+
+after downloading the exe file of jdk, just click on it then next---next and finish 
+
+after finishing the exe file, we will get the java setup in our system in C drive program files.
+
+
+copy the path till bin folder(C:\Program Files\Java\jdk1.8.0_171\bin)
+
+and bin folder is containing a file named javaC(java compiler) that is responsible for conversion of the .java file into .class file.
+
+
+after setting the path variable check the java version from cmd----> java -version
+
+
+how we setup the path variable ?
+
+
+java setup
+
+https://www.oracle.com/java/technologies/downloads/
+
+
+
+
+64 bit eclipse --------
+
+https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/photon/R/eclipse-jee-photon-R-win32-x86_64.zip
+
+
+32 bit 
+
+https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/photon/R/eclipse-jee-photon-R-win32.zip
+
+
+after downloading the eclipse, you need to extract that folder.
+
+
+what is workspace ?
+workspace is the location in your system where your code will be saved.
+
+
+
+
+what do you mean by class ? 
+
+Class is a collection of variable + method.
+
+Student is a class, Rahul is a Student.
+Mobile is a class, Samsung is a mobile.
+Laptop is a class, Dell is a laptop.
+
+
+A class contains variable + method.
+
+what do you mean by variable ?
+which store some value and value can be change.
+
+what do you mean by method ?
+for performing any action(operation) we create method for it.
+
+
+
+code will execute line by line from the main method. code execution will start from the main method.
+
+Piller1----------------------Class creation-------------variable + method
+Piller2----------------------main method creation----main method is given by java, that is the entry point of code execution.
+Piller3--------------------Object creation---------------in the main method
+Piller4----------------------Calling(Accessing) the variable and method of the class.
+
+where we will create the object ?
+in the main method.
+
+why we create the object ?
+so that we can call the variable and method of the class.
+
+
+what is the syntax of object creation ?
+
+classname reference_variable=new classname();
+
+Student deepak=new Student();
+
+Student sanchit=new Student();
+
+Student sahil=new Student();
+
+
+here new keyword will create the object, after that memory will be allocated. there will be some address of that memory.
+reference_variable will point to that memory address.
+
+
+
+
+
+Assignment---------------------->
+
+Create a class named Student, put two variables age and rollNo, put two methods display1 and display2---print some msgs in these
+Create object1(Deepak), call both the variables, assign some value and print those values and call both the methods also.
+Create another object2(Deep),call both the variables, assign some value and print those values and call both the methods also.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
